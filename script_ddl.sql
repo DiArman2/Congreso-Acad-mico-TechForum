@@ -1,0 +1,39 @@
+-- CREATE TABLE ponente (
+--  ponente_id SERIAL PRIMARY KEY,
+--  name VARCHAR(100) NOT NULL,
+--  specialty VARCHAR(50) NOT NULL,
+--  origin_country VARCHAR (50)
+-- );
+-- CREATE TABLE sala (
+-- numero_sala INTEGER PRIMARY KEY,
+-- capacity INTEGER NOT NULL,
+-- has_projector BOOLEAN NOT NULL
+-- );
+-- CREATE TABLE asistente(
+-- dni VARCHAR (10) PRIMARY KEY,
+-- full_name VARCHAR (100) NOT NULL,
+-- email VARCHAR(100) UNIQUE NOT NULL,
+-- institution VARCHAR(100)
+-- );
+-- CREATE TABLE charla (
+-- codigo_charla SERIAL PRIMARY KEY,
+-- title VARCHAR (150) NOT NULL,
+-- duration_minutes INTEGER NOT NULL,
+-- difficulty_level VARCHAR (20),
+-- ponente_id INTEGER NOT NULL,
+-- numero_sala INTEGER NOT NULL,
+-- FOREIGN KEY(ponente_id) REFERENCES ponente (ponente_id),
+-- FOREIGN KEY (numero_sala) REFERENCES sala(numero_sala)
+-- );
+-- CREATE TABLE inscripcion (
+-- asistente_dni VARCHAR(20) NOT NULL,
+-- codigo_charla INTEGER NOT NULL,
+-- assist_place BOOLEAN,
+-- qualification INTEGER,
+-- PRIMARY KEY (asistente_dni, codigo_charla),
+-- FOREIGN KEY (asistente_dni) REFERENCES asistente (dni),
+-- FOREIGN KEY (codigo_charla) REFERENCES charla(codigo_charla)
+-- );
+--ALTER TABLE ponente ADD COLUMN telefono VARCHAR (15);
+--ALTER TABLE sala ADD CONSTRAINT capacity CHECK (capacity>0);
+--ALTER TABLE inscripcion ADD CONSTRAINT qualification CHECK (qualification>0 AND qualification<6);

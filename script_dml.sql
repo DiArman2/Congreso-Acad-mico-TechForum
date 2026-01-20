@@ -1,0 +1,50 @@
+--SELECT * FROM sala
+-- INSERT INTO sala (numero_sala, capacity, has_projector) VALUES
+-- (1, 50, TRUE),
+-- (2, 30, FALSE),
+-- (3, 100, TRUE);
+--SELECT * FROM sala
+--SELECT * FROM ponente;
+-- INSERT INTO ponente (name, specialty, origin_country, telefono) VALUES
+-- ('Ana Torres', 'Inteligencia Artificial', 'Ecuador', 0959302255),
+-- ('Luis Gomez', 'Ciberseguridad', 'Colombia', 0959302255),
+-- ('Maria Lopez', 'Bases de Datos', 'Ecuador', 0959302255);
+--SELECT * FROM ponente;
+--SELECT * FROM asistente;
+-- INSERT INTO asistente (dni, full_name, email, institution) VALUES
+-- ('2350196788', 'Carlos Pérez', 'carlos@mail.com', 'ESPE'),
+-- ('0959204576', 'Laura Sánchez', 'laura@mail.com', 'ESPOL'),
+-- ('0235754978', 'Miguel Ruiz', 'miguel@mail.com', 'UTE'),
+-- ('1717895628', 'Andrea Vega', 'andrea@mail.com', 'ESPE'),
+-- ('1714698850', 'Pedro Mora', 'pedro@mail.com', 'PUCE');
+--SELECT * FROM asistente;
+--SELECT * FROM charla;
+-- INSERT INTO charla (title, duration_minutes, difficulty_level, ponente_id, numero_sala) VALUES
+-- ('IA en la Educación', 60, 'Intermedio', 1, 1),
+-- ('Seguridad en la Nube', 45, 'Avanzado', 2, 2),
+-- ('Modelado Relacional', 90, 'Básico', 3, 3);
+--SELECT * FROM charla;
+--SELECT * FROM inscripcion;
+-- INSERT INTO inscripcion (asistente_dni, codigo_charla, assist_place, qualification) VALUES
+-- ('2350196788', 1, TRUE, 4),
+-- ('0959204576', 1, TRUE, 5),
+-- ('0235754978', 2, TRUE, 3),
+-- ('1717895628', 3, FALSE, NULL),
+-- ('1714698850', 2, TRUE, 5);
+--SELECT * FROM inscripcion;
+--SELECT * FROM sala WHERE numero_sala = 1;
+-- UPDATE sala SET capacity = capacity + 10
+-- WHERE numero_sala = 1;
+--SELECT * FROM sala WHERE numero_sala = 1;
+-- SELECT * FROM inscripcion
+-- WHERE asistente_dni = '0235754978' AND codigo_charla = 2;
+-- UPDATE inscripcion SET qualification = 5
+-- WHERE asistente_dni = '0235754978' AND codigo_charla = 2;
+-- SELECT * FROM inscripcion
+-- WHERE asistente_dni = '0235754978' AND codigo_charla = 2;
+--DELETE FROM charla WHERE codigo_charla = 1;
+--SELECT * FROM inscripcion WHERE asistente_dni = '1717895628';
+--DELETE FROM inscripcion WHERE asistente_dni = '1717895628';
+--DELETE FROM asistente WHERE dni = '1717895628';
+SELECT * FROM asistente WHERE dni = '1717895628';
+
